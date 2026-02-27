@@ -51,7 +51,7 @@ export default function App() {
             "message:show",
             [
               "text",
-              "Chào bạn, cảm ơn đã cài đặt ứng dụng! Bạn có cần mình hỗ trợ hướng dẫn sử dụng hay thiết lập không? Mình luôn ở đây nhé! 🚀"
+              "Hi! Thanks for downloading Vibita. We're so glad to have you! If you need any help or have questions while using the app, just send us a message. We’re always here for you."
             ]
           ]);
           localStorage.setItem("crisp_welcome_shown", "true");
