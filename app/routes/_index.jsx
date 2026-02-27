@@ -1,5 +1,6 @@
+
 import { redirect } from "@remix-run/node";
-import { login } from "../shopify.server";
+// import { login } from "../shopify.server";
 
 export const loader = async ({ request }) => {
   const url = new URL(request.url);
@@ -8,7 +9,8 @@ export const loader = async ({ request }) => {
     throw redirect(`/app?${url.searchParams.toString()}`);
   }
 
-  return await login(request);
+  // return await login(request);
+  return null;
 };
 
 export default function Index() {

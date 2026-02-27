@@ -1,0 +1,754 @@
+--- figma_dashboard.json ---
+- [FRAME] Site 18
+  - [FRAME] Frame 48
+    - [FRAME] Frame 18
+      - [FRAME] Frame 12
+        - [TEXT] Dashboard: "Dashboard "
+    - [FRAME] Button
+      - [TEXT] Label: "Create new feed"
+  - [FRAME] Frame 427321380
+    - [FRAME] Order Status
+      - [FRAME] Frame 427321381
+        - [TEXT] Store name: "Store name"
+      - [FRAME] Frame 427321931
+        - [TEXT] xq3e02-aa: "xq3e02-aa"
+        - [INSTANCE] external
+          - [VECTOR] Vector
+          - [VECTOR] Vector
+    - [FRAME] Order Status
+      - [FRAME] Frame 427321381
+        - [TEXT] Current plan:: "Current plan:"
+      - [FRAME] Frame 427321931
+        - [TEXT] Trial Plan – 8 day(s) left: "Trial Plan – 8 day(s) left"
+    - [FRAME] Order Status
+      - [FRAME] Frame 427321381
+        - [TEXT] Total products:: "Total products:"
+      - [FRAME] Frame 427321931
+        - [TEXT] 9 / 10,000 (max): "9 / 10,000 (max)"
+    - [FRAME] Order Status
+      - [FRAME] Frame 427321381
+        - [TEXT] Creadit(s): "Creadit(s)"
+      - [FRAME] Frame 427321931
+        - [TEXT] 0: "0"
+    - [FRAME] Order Status
+      - [INSTANCE] receipt
+        - [VECTOR] Vector
+        - [VECTOR] Vector
+        - [VECTOR] Vector
+        - [VECTOR] Vector
+      - [FRAME] Frame 427321931
+        - [TEXT] View Billing: "View Billing"
+  - [FRAME] Frame 52
+    - [FRAME] Frame 427321932
+      - [FRAME] Frame 107
+        - [FRAME] Frame 104
+          - [TEXT] All: "All"
+        - [FRAME] Frame 105
+          - [TEXT] Add: "Add"
+        - [FRAME] Frame 107
+          - [TEXT] Update: "Update"
+        - [FRAME] Frame 108
+          - [TEXT] Export: "Export"
+        - [FRAME] Frame 109
+          - [TEXT] Remove: "Remove"
+      - [FRAME] Frame 427321934
+        - [INSTANCE] SearchField
+          - [TEXT] Label: "Label"
+          - [FRAME] Input
+            - [INSTANCE] search
+              - [VECTOR] Vector
+          - [TEXT] Details: "Details"
+        - [FRAME] Frame 427321933
+          - [INSTANCE] filter
+            - [VECTOR] Vector
+            - [VECTOR] Vector
+            - [VECTOR] Vector
+    - [FRAME] Frame 427321944
+      - [FRAME] Frame 427321938
+        - [TEXT] Feed Name: "Feed Name"
+        - [TEXT] Connection: "Connection"
+        - [TEXT] Status: "Status"
+        - [TEXT] Automatic: "Automatic"
+      - [FRAME] Frame 427321937
+        - [INSTANCE] chevron-down
+          - [VECTOR] Vector
+        - [FRAME] Frame 427321939
+          - [FRAME] Frame 427321936
+            - [FRAME] Frame 3
+              - [INSTANCE] upload
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+            - [FRAME] Frame 427321935
+              - [TEXT] file-chinh-sua: "file-chinh-sua"
+              - [TEXT] Update: "Update"
+          - [FRAME] Frame 427321940
+            - [TEXT] Upload File: "Upload File"
+          - [FRAME] Frame 427321941
+            - [FRAME] Frame 427321943
+              - [INSTANCE] Badge
+                - [FRAME] Icon wrapper
+                  - [INSTANCE] Icon
+                    - [VECTOR] Icon
+                - [TEXT] Badge: "Ready"
+          - [FRAME] Frame 427321942
+            - [TEXT] No Automatic: "No Automatic"
+      - [FRAME] Frame 427321939
+        - [INSTANCE] chevron-down
+          - [VECTOR] Vector
+        - [FRAME] Frame 427321939
+          - [FRAME] Frame 427321936
+            - [FRAME] Frame 3
+              - [INSTANCE] upload
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+            - [FRAME] Frame 427321935
+              - [TEXT] file-chinh-sua: "file-chinh-sua"
+              - [TEXT] Update: "Update"
+          - [FRAME] Frame 427321940
+            - [TEXT] Upload File: "Upload File"
+          - [FRAME] Frame 427321941
+            - [FRAME] Frame 427321943
+              - [INSTANCE] Badge
+                - [FRAME] Icon wrapper
+                  - [INSTANCE] Icon
+                    - [VECTOR] Icon
+                - [TEXT] Badge: "Ready"
+          - [FRAME] Frame 427321942
+            - [TEXT] No Automatic: "No Automatic"
+      - [FRAME] Frame 427321940
+        - [INSTANCE] chevron-down
+          - [VECTOR] Vector
+        - [FRAME] Frame 427321939
+          - [FRAME] Frame 427321936
+            - [FRAME] Frame 3
+              - [INSTANCE] upload
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+            - [FRAME] Frame 427321935
+              - [TEXT] file-chinh-sua: "file-chinh-sua"
+              - [TEXT] Update: "Update"
+          - [FRAME] Frame 427321940
+            - [TEXT] Upload File: "Upload File"
+          - [FRAME] Frame 427321941
+            - [FRAME] Frame 427321943
+              - [INSTANCE] Badge
+                - [FRAME] Icon wrapper
+                  - [INSTANCE] Icon
+                    - [VECTOR] Icon
+                - [TEXT] Badge: "Ready"
+          - [FRAME] Frame 427321942
+            - [TEXT] No Automatic: "No Automatic"
+      - [FRAME] Frame 427321941
+        - [FRAME] Frame 427321945
+          - [INSTANCE] chevron-down
+            - [VECTOR] Vector
+          - [FRAME] Frame 427321939
+            - [FRAME] Frame 427321936
+              - [FRAME] Frame 3
+                - [INSTANCE] upload
+                  - [VECTOR] Vector
+                  - [VECTOR] Vector
+              - [FRAME] Frame 427321935
+                - [TEXT] file-chinh-sua: "file-chinh-sua"
+                - [TEXT] Update: "Update"
+            - [FRAME] Frame 427321940
+              - [TEXT] Upload File: "Upload File"
+            - [FRAME] Frame 427321941
+              - [FRAME] Frame 427321943
+                - [INSTANCE] Badge
+                  - [FRAME] Icon wrapper
+                    - [INSTANCE] Icon
+                      - [VECTOR] Icon
+                  - [TEXT] Badge: "Ready"
+            - [FRAME] Frame 427321942
+              - [TEXT] No Automatic: "No Automatic"
+        - [FRAME] Frame 99
+          - [FRAME] Frame 87
+            - [FRAME] Frame 93
+              - [TEXT] Matching column (1): "Matching column (1)"
+              - [FRAME] Frame 92
+                - [TEXT] Edit: "Edit"
+                - [INSTANCE] edit
+                  - [VECTOR] Vector
+            - [FRAME] Frame 427321946
+              - [TEXT] SKU (Variant’s SKU): "SKU (Variant’s SKU)"
+              - [FRAME] Frame 88
+                - [TEXT] 10: "10"
+                - [FRAME] Frame 89
+                  - [TEXT] Product key separator: "Product key separator"
+              - [INSTANCE] Banner
+                - [FRAME] Icon
+                  - [INSTANCE] info
+                    - [VECTOR] Vector
+                    - [VECTOR] Vector
+                    - [VECTOR] Vector
+                - [FRAME] Content
+                  - [FRAME] Text
+                    - [TEXT] Body: "Update duplicate product with same product identifier"
+                  - [FRAME] Actions
+                    - [INSTANCE] Primary action
+                      - [FRAME] icon wrapper for auto layout
+                        - [INSTANCE] Icon
+                          - [VECTOR] Icon
+                      - [TEXT] Label: "Button"
+                    - [INSTANCE] Secondary action
+                      - [FRAME] icon wrapper for auto layout
+                        - [INSTANCE] Icon
+                          - [VECTOR] Icon
+                      - [TEXT] Label: "Button"
+                - [FRAME] Layout frame
+                  - [INSTANCE] Secondary action
+                    - [INSTANCE] Icon
+                      - [VECTOR] Vector
+          - [FRAME] Frame 95
+            - [FRAME] Frame 94
+              - [TEXT] Filter: "Filter"
+              - [FRAME] Frame 92
+                - [TEXT] Edit: "Edit"
+                - [INSTANCE] edit
+                  - [VECTOR] Vector
+            - [FRAME] Frame 96
+              - [TEXT] Store product filter:: "Store product filter: "
+              - [FRAME] Frame 88
+                - [INSTANCE] TextField
+                  - [TEXT] Label: "Label"
+                  - [FRAME] Frame 7
+                    - [FRAME] Leading
+                      - [FRAME] Frame 16
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] Prefix: "Prefix"
+                    - [TEXT] Placeholder: "Published"
+                    - [FRAME] Trailing
+                      - [TEXT] Suffix: "Suffix"
+                      - [FRAME] Frame 17
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] 0/240: "0/240"
+                  - [TEXT] Details: "Details"
+                - [TEXT] equa to: "equa to"
+                - [INSTANCE] TextField
+                  - [TEXT] Label: "Label"
+                  - [FRAME] Frame 7
+                    - [FRAME] Leading
+                      - [FRAME] Frame 16
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] Prefix: "Prefix"
+                    - [TEXT] Placeholder: "Any"
+                    - [FRAME] Trailing
+                      - [TEXT] Suffix: "Suffix"
+                      - [FRAME] Frame 17
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] 0/240: "0/240"
+                  - [TEXT] Details: "Details"
+          - [FRAME] Frame 95
+            - [FRAME] Frame 94
+              - [TEXT] Advanced settings (0): "Advanced settings (0)"
+              - [FRAME] Frame 92
+                - [TEXT] Edit: "Edit"
+                - [INSTANCE] edit
+                  - [VECTOR] Vector
+            - [FRAME] Frame 97
+              - [FRAME] Frame 88
+                - [INSTANCE] TextField
+                  - [TEXT] Label: "Label"
+                  - [FRAME] Frame 7
+                    - [FRAME] Leading
+                      - [FRAME] Frame 16
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] Prefix: "Prefix"
+                    - [TEXT] Placeholder: "Auto publish  product"
+                    - [FRAME] Trailing
+                      - [TEXT] Suffix: "Suffix"
+                      - [FRAME] Frame 17
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] 0/240: "0/240"
+                  - [TEXT] Details: "Details"
+                - [TEXT] equa to: "equa to"
+                - [INSTANCE] TextField
+                  - [TEXT] Label: "Label"
+                  - [FRAME] Frame 7
+                    - [FRAME] Leading
+                      - [FRAME] Frame 16
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] Prefix: "Prefix"
+                    - [TEXT] Placeholder: "No action"
+                    - [FRAME] Trailing
+                      - [TEXT] Suffix: "Suffix"
+                      - [FRAME] Frame 17
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] 0/240: "0/240"
+                  - [TEXT] Details: "Details"
+              - [FRAME] Frame 95
+                - [INSTANCE] TextField
+                  - [TEXT] Label: "Label"
+                  - [FRAME] Frame 7
+                    - [FRAME] Leading
+                      - [FRAME] Frame 16
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] Prefix: "Prefix"
+                    - [TEXT] Placeholder: "Auto unpublish / archive"
+                    - [FRAME] Trailing
+                      - [TEXT] Suffix: "Suffix"
+                      - [FRAME] Frame 17
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] 0/240: "0/240"
+                  - [TEXT] Details: "Details"
+                - [TEXT] equa to: "equa to"
+                - [INSTANCE] TextField
+                  - [TEXT] Label: "Label"
+                  - [FRAME] Frame 7
+                    - [FRAME] Leading
+                      - [FRAME] Frame 16
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] Prefix: "Prefix"
+                    - [TEXT] Placeholder: "No action"
+                    - [FRAME] Trailing
+                      - [TEXT] Suffix: "Suffix"
+                      - [FRAME] Frame 17
+                        - [INSTANCE] blank
+                          - [VECTOR] Vector
+                          - [VECTOR] Vector
+                      - [TEXT] 0/240: "0/240"
+                  - [TEXT] Details: "Details"
+
+--- figma_notifications.json ---
+- [FRAME] Site 17
+  - [FRAME] Frame 48
+    - [FRAME] Frame 18
+      - [FRAME] Frame 12
+        - [TEXT] Create new feed: "Notification"
+    - [FRAME] Button
+      - [TEXT] Label: "Next "
+      - [INSTANCE] arrow-right
+        - [VECTOR] Vector
+  - [FRAME] Frame 52
+    - [INSTANCE] TextField
+      - [TEXT] Label: "Label"
+      - [FRAME] Frame 7
+        - [FRAME] Leading
+          - [FRAME] Frame 16
+            - [INSTANCE] blank
+              - [VECTOR] Vector
+              - [VECTOR] Vector
+          - [TEXT] Prefix: "Prefix"
+        - [TEXT] Placeholder: "Notification"
+        - [FRAME] Trailing
+          - [TEXT] Suffix: "Suffix"
+          - [FRAME] Frame 17
+            - [INSTANCE] blank
+              - [VECTOR] Vector
+              - [VECTOR] Vector
+          - [TEXT] 0/240: "0/240"
+      - [TEXT] Details: "Support multiple emails, separated by comma. eg a@a.com, b@b.com"
+    - [INSTANCE] TextField
+      - [TEXT] Label: "Notification email language"
+      - [FRAME] Frame 7
+        - [FRAME] Leading
+          - [FRAME] Frame 16
+            - [INSTANCE] blank
+              - [VECTOR] Vector
+              - [VECTOR] Vector
+          - [TEXT] Prefix: "Prefix"
+        - [TEXT] Placeholder: "English"
+        - [FRAME] Trailing
+          - [TEXT] Suffix: "Suffix"
+          - [FRAME] Frame 17
+            - [INSTANCE] blank
+              - [VECTOR] Vector
+              - [VECTOR] Vector
+          - [TEXT] 0/240: "0/240"
+      - [TEXT] Details: "Details"
+    - [FRAME] Frame 81
+      - [FRAME] Frame 83
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Daily summary email"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Sync success"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Sync failure"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Low credit alert (less than 10)"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "New features and special offers"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+      - [FRAME] Frame 82
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Low stock alert.\nLow stock level that has been set to each update product feed"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Back in stock alert.\nProducts that are back in stock from each update feed"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Quantity zero alert\nWhen update stops reaching the threshold selected in Advanced"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Transactions\nEvents such as subscriptions, uninstalls, important updates etc"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Quantity zero alert\nWhen update stops reaching the threshold selected in Advanced"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Transactions\nEvents such as subscriptions, uninstalls, important updates etc"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+        - [INSTANCE] Switch
+          - [FRAME] Checkbox + label
+            - [FRAME] Switch
+              - [ELLIPSE] Switch
+            - [FRAME] Label
+              - [TEXT] Label: "Milestone\nSpecial reminders such as first time usage and account inactivity"
+          - [FRAME] Help text
+            - [FRAME] Spacer - for mobile text alignment
+            - [TEXT] Help text: "Help text"
+
+--- figma_account.json ---
+- [FRAME] Site 19
+  - [FRAME] Frame 48
+    - [FRAME] Frame 18
+      - [FRAME] Frame 12
+        - [TEXT] Manage account: "Manage account"
+    - [FRAME] Button
+      - [TEXT] Label: "Save"
+  - [FRAME] Frame 53
+    - [TEXT] Public token: "Public token"
+    - [FRAME] TextField
+      - [TEXT] Public Token: "Public Token"
+      - [FRAME] Frame 7
+        - [FRAME] Leading
+          - [FRAME] Frame 16
+            - [INSTANCE] blank
+              - [VECTOR] Vector
+              - [VECTOR] Vector
+          - [TEXT] Prefix: "Prefix"
+        - [TEXT] Notification: "Notification"
+        - [INSTANCE] duplicate
+          - [VECTOR] Vector
+          - [VECTOR] Vector
+        - [FRAME] Trailing
+          - [TEXT] Suffix: "Suffix"
+          - [FRAME] Frame 17
+            - [INSTANCE] blank
+              - [VECTOR] Vector
+              - [VECTOR] Vector
+          - [TEXT] 0/240: "0/240"
+      - [TEXT] Details: "Use this public token to share your inventory with your buyers"
+    - [FRAME] Frame 84
+      - [TEXT] Apply filters certain products to be shared with buyers: "Apply filters certain products to be shared with buyers"
+      - [INSTANCE] Button
+        - [FRAME] Icon
+          - [INSTANCE] Icon
+            - [VECTOR] Vector
+            - [VECTOR] Vector
+        - [TEXT] Label: "Apply filter"
+  - [FRAME] Frame 52
+    - [TEXT] Language and time zone: "Language and time zone"
+    - [INSTANCE] Select
+      - [TEXT] Label: "Preferred language"
+      - [FRAME] Content
+        - [FRAME] Icon
+          - [INSTANCE] blank
+            - [VECTOR] Vector
+            - [VECTOR] Vector
+        - [FRAME] Leading
+          - [TEXT] Placeholder: "English"
+        - [INSTANCE] select
+          - [VECTOR] Vector
+          - [VECTOR] Vector
+      - [TEXT] Details: "Details"
+    - [INSTANCE] Select
+      - [TEXT] Label: "Timezone"
+      - [FRAME] Content
+        - [FRAME] Icon
+          - [INSTANCE] blank
+            - [VECTOR] Vector
+            - [VECTOR] Vector
+        - [FRAME] Leading
+          - [TEXT] Placeholder: "(GMT-05:00) Eastern Time (US & Canada)"
+        - [INSTANCE] select
+          - [VECTOR] Vector
+          - [VECTOR] Vector
+      - [TEXT] Details: "Details"
+  - [FRAME] Frame 54
+    - [TEXT] Alert setting: "Alert setting"
+    - [FRAME] Frame 427321909
+      - [FRAME] Frame 427321908
+        - [FRAME] TextField
+          - [TEXT] Quantity zero alert: "Quantity zero alert"
+          - [FRAME] Frame 7
+            - [FRAME] Leading
+              - [FRAME] Frame 16
+                - [INSTANCE] blank
+                  - [VECTOR] Vector
+                  - [VECTOR] Vector
+              - [TEXT] Prefix: "Prefix"
+            - [TEXT] 80: "80"
+            - [TEXT] %: "%"
+            - [FRAME] Trailing
+              - [TEXT] Suffix: "Suffix"
+              - [FRAME] Frame 17
+                - [INSTANCE] blank
+                  - [VECTOR] Vector
+                  - [VECTOR] Vector
+              - [TEXT] 0/240: "0/240"
+          - [TEXT] Details: "Details"
+        - [TEXT] Halt process when 80% of products quantity set to zero. Once the selected above is reached, the update stops and a warning message is displayed.: "Halt process when 80% of products quantity set to zero. Once the selected above is reached, the update stops and a warning message is displayed."
+        - [FRAME] Checkbox
+          - [FRAME] Checkbox + label
+            - [FRAME] Frame 427321947
+              - [FRAME] Checkbox
+                - [FRAME] Check
+                  - [VECTOR] Check
+            - [FRAME] Label
+              - [TEXT] When enabled - Safety check ON - sync will stop if over 80% of product quantities drop to zero: "When enabled - Safety check ON - sync will stop if over 80% of product quantities drop to zero"
+          - [FRAME] Details
+            - [TEXT] Help text message: "Details"
+      - [FRAME] Frame 427321909
+        - [FRAME] TextField
+          - [TEXT] Remove product alert: "Remove product alert"
+          - [INSTANCE] Banner
+            - [FRAME] Icon
+              - [INSTANCE] alert-triangle
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+            - [FRAME] Content
+              - [FRAME] Text
+                - [TEXT] Body: "Lower threshold to prevent many products from being removed"
+              - [FRAME] Actions
+                - [INSTANCE] Primary action
+                  - [FRAME] icon wrapper for auto layout
+                    - [INSTANCE] Icon
+                      - [VECTOR] Icon
+                  - [TEXT] Label: "Button"
+                - [INSTANCE] Secondary action
+                  - [FRAME] icon wrapper for auto layout
+                    - [INSTANCE] Icon
+                      - [VECTOR] Icon
+                  - [TEXT] Label: "Button"
+            - [FRAME] Layout frame
+              - [INSTANCE] Secondary action
+                - [INSTANCE] Icon
+                  - [VECTOR] Vector
+          - [FRAME] Frame 7
+            - [FRAME] Leading
+              - [FRAME] Frame 16
+                - [INSTANCE] blank
+                  - [VECTOR] Vector
+                  - [VECTOR] Vector
+              - [TEXT] Prefix: "Prefix"
+            - [TEXT] 2: "2"
+            - [TEXT] %: "%"
+            - [FRAME] Trailing
+              - [TEXT] Suffix: "Suffix"
+              - [FRAME] Frame 17
+                - [INSTANCE] blank
+                  - [VECTOR] Vector
+                  - [VECTOR] Vector
+              - [TEXT] 0/240: "0/240"
+          - [TEXT] Details: "Details"
+        - [TEXT] Halt process when 2% of products being removed. Once the threshold selected above is reached, removing products will stop and warning message is displayed.: "Halt process when 2% of products being removed. Once the threshold selected above is reached, removing products will stop and warning message is displayed."
+        - [FRAME] Checkbox
+          - [FRAME] Checkbox + label
+            - [FRAME] Frame 427321947
+              - [FRAME] Checkbox
+                - [FRAME] Check
+                  - [VECTOR] Check
+            - [FRAME] Label
+              - [TEXT] Use highest quantity value when same SKU detected from multiple feeds.: "Use highest quantity value when same SKU detected from multiple feeds."
+          - [FRAME] Details
+            - [TEXT] Help text message: "Details"
+          - [FRAME] Frame 427321912
+            - [TEXT] Contact support to enable this option: "Contact support to enable this option"
+            - [FRAME] Frame 49
+              - [TEXT] Learn more: "Learn more"
+              - [INSTANCE] question-circle
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+        - [FRAME] Help text
+          - [FRAME] Spacer - for mobile text alignment
+          - [TEXT] Help text: "Help text"
+
+--- figma_billing.json ---
+- [FRAME] Site 20
+  - [FRAME] Frame 48
+    - [FRAME] Frame 18
+      - [FRAME] Frame 12
+        - [TEXT] Billing: "Billing "
+  - [FRAME] Frame 53
+    - [TEXT] Monthly plan – continuous sync: "Monthly plan – continuous sync"
+    - [FRAME] Frame 427321915
+      - [FRAME] Frame 427321916
+        - [TEXT] Current plan: "Current plan"
+        - [FRAME] Frame 427321914
+          - [TEXT] Trial: "Trial"
+          - [TEXT] (8 days left): "(8 days left)"
+      - [INSTANCE] Button
+        - [FRAME] Icon
+          - [INSTANCE] Icon
+            - [VECTOR] Vector
+            - [VECTOR] Vector
+        - [TEXT] Label: "Manage plan"
+    - [FRAME] Frame 427321917
+      - [TEXT] Plan limits: "Plan limits"
+      - [FRAME] Frame 427321921
+        - [FRAME] Frame 427321918
+          - [FRAME] Frame 427321917
+            - [TEXT] Feed limit: 1 / 3 (max): "Feed limit: 1 / 3 (max)"
+            - [TEXT] Total number of update / export feeds: "Total number of update / export feeds"
+        - [FRAME] Frame 427321920
+          - [FRAME] Frame 427321917
+            - [TEXT] Total products: 9 / 10,000 (max): "Total products:  9 / 10,000 (max)"
+            - [TEXT] Total products scanned, filter reduce count: "Total products scanned, filter reduce count"
+        - [FRAME] Frame 427321919
+          - [FRAME] Frame 427321917
+            - [TEXT] Minimum frequency sync: Every 24 hours: "Minimum frequency sync: Every 24 hours"
+            - [TEXT] Sets the minimum sync interval per feed: "Sets the minimum sync interval per feed"
+    - [FRAME] Frame 427321916
+      - [TEXT] Included: "Included "
+      - [FRAME] Frame 427321924
+        - [FRAME] Frame 427321925
+          - [INSTANCE] check
+            - [VECTOR] Vector
+          - [FRAME] Frame 427321922
+            - [FRAME] Frame 3
+              - [INSTANCE] upload
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+            - [TEXT] Update: "Update"
+        - [FRAME] Frame 427321926
+          - [INSTANCE] check
+            - [VECTOR] Vector
+          - [FRAME] Frame 427321923
+            - [FRAME] Frame 3
+              - [INSTANCE] export
+                - [VECTOR] Vector
+                - [VECTOR] Vector
+            - [TEXT] Export: "Export"
+        - [FRAME] Frame 427321927
+          - [INSTANCE] check
+            - [VECTOR] Vector
+          - [TEXT] Monthly plan for continous access to update/export/remove. No extra credits needed: "Monthly plan for continous access to update/export/remove. No extra credits needed"
+  - [FRAME] Frame 52
+    - [TEXT] Pay as you add products: "Pay as you add products"
+    - [FRAME] Frame 427321915
+      - [FRAME] Frame 427321916
+        - [TEXT] Credit(s): "Credit(s)"
+        - [FRAME] Frame 427321914
+          - [TEXT] 0: "0"
+      - [INSTANCE] Button
+        - [FRAME] Icon
+          - [INSTANCE] Icon
+            - [VECTOR] Vector
+            - [VECTOR] Vector
+        - [TEXT] Label: "Buy credits(s)"
+    - [FRAME] Frame 427321916
+      - [TEXT] Included: "Included"
+      - [FRAME] Frame 427321924
+        - [FRAME] Frame 427321928
+          - [INSTANCE] check
+            - [VECTOR] Vector
+          - [FRAME] Frame 427321922
+            - [FRAME] Frame 4
+              - [INSTANCE] edit
+                - [VECTOR] Vector
+            - [TEXT] Add: "Add"
+        - [FRAME] Frame 427321929
+          - [INSTANCE] check
+            - [VECTOR] Vector
+          - [TEXT] Purchase anytime to add new products: "Purchase anytime to add new products"
+        - [FRAME] Frame 427321930
+          - [INSTANCE] x
+            - [VECTOR] Vector
+          - [TEXT] Not used for update/export/remove: "Not used for update/export/remove"
+

@@ -9,8 +9,8 @@ generator client {
 // enough when changing adapters.
 // See https://www.prisma.io/docs/orm/reference/prisma-schema-reference#string for more information
 datasource db {
-  provider = "sqlite"
-  url      = "file:dev.sqlite"
+  provider = "mysql"
+  url      = env("DATABASE_URL")
 }
 
 model Session {
@@ -36,4 +36,20 @@ model OrderState {
   shop        String
   isProcessed Boolean  @default(false)
   updatedAt   DateTime @updatedAt
+}
+
+model Settings {
+  shop          String  @id
+  email         String?
+  language      String? @default("English")
+  dailySummary  Boolean @default(true)
+  syncSuccess   Boolean @default(true)
+  syncFailure   Boolean @default(true)
+  lowCredit     Boolean @default(true)
+  newFeatures   Boolean @default(false)
+  lowStock      Boolean @default(false)
+  backInStock   Boolean @default(true)
+  quantityZero  Boolean @default(true)
+  transactions  Boolean @default(true)
+  milestone     Boolean @default(true)
 }

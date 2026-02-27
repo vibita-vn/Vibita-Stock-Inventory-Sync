@@ -1,8 +1,8 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
 client_id = "235d0dec4f29672f0febc005b8ce344c"
-name = "Vibita Lite"
-application_url = "https://lite.vibita.io"
+name = "Vibita: Stock & Inventory Sync"
+application_url = "https://vibita-lite-k27wcpejsq-as.a.run.app"
 embedded = true
 
 [build]

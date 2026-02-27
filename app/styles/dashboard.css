@@ -1,0 +1,1051 @@
+/* ===========================
+   Dashboard Design (Pixel Perfect from Figma JSON node 177:2271)
+   =========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Colors from Figma */
+  --mc-bg-page: #f3f3f3;
+  --mc-bg-card: #ffffff;
+  --mc-bg-input: #ffffff;
+
+  --mc-text-primary: #303030;
+  --mc-text-subdued: #5e5e5e;
+  --mc-text-placeholder: #b5b5b5;
+  --mc-text-link: #005bd3;
+  --mc-text-white: #ffffff;
+
+  --mc-icon-default: #4a4a4a;
+  --mc-icon-muted: #8a8a8a;
+
+  --mc-border: #8a8a8a;
+  --mc-border-light: #e8e8e8;
+  --mc-btn-dark: #303030;
+
+  /* Badge — Figma: bg=#cdfed4, text=#014b40 */
+  --db-badge-bg: #cdfed4;
+  --db-badge-text: #014b40;
+
+  /* Billing card */
+  --db-billing-bg: #d5ebff;
+  --db-billing-text: #003a5a;
+
+  /* Purple feed icon — Figma: bg=#d187f3, icon=#5b0c80 */
+  --db-feed-icon-bg: #d187f3;
+  --db-feed-icon-fg: #5b0c80;
+
+  /* Font */
+  --mc-font-family: 'Inter', sans-serif;
+  --mc-radius-card: 12px;
+  --mc-radius-input: 8px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--mc-bg-page);
+  font-family: var(--mc-font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+.db-page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+  background-color: transparent;
+  color: var(--mc-text-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+div,
+input,
+button {
+  font-family: var(--mc-font-family);
+}
+
+/* ================ HEADER ================ */
+.db-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.db-header__title {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--mc-text-primary);
+  margin: 0;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+}
+
+/* Figma: Button 118×32, bg=#303030, r=8, pad 6/12, fontSize 12 */
+.db-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  background: var(--mc-btn-dark);
+  color: var(--mc-text-white);
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 400;
+  cursor: pointer;
+  text-decoration: none;
+  line-height: 16px;
+  height: 32px;
+  box-sizing: border-box;
+}
+
+.db-btn-primary:hover {
+  background: #1a1a1a;
+}
+
+/* ================ 5 STATUS CARDS ================
+   Figma: 1040×88, HORIZONTAL, gap=16 */
+.db-status-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+/* Each card: 195×88, bg=#ffffff, VERTICAL, gap=8, r=12, pad 20/16 */
+.db-status-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--mc-bg-card);
+  border-radius: var(--mc-radius-card);
+  padding: 20px 16px;
+  min-width: 0;
+}
+
+.db-status-card--billing {
+  background: var(--db-billing-bg);
+}
+
+.db-status-card__label-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.db-status-card__label {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--mc-text-subdued);
+  line-height: 20px;
+  margin: 0;
+}
+
+.db-status-card__value-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.db-status-card__value {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--mc-text-primary);
+  line-height: 20px;
+}
+
+.db-status-card__value--link {
+  color: var(--mc-text-link);
+  text-decoration: none;
+}
+
+.db-status-card--billing .db-status-card__label,
+.db-status-card--billing .db-status-card__value,
+.db-status-card--billing .db-status-card__value--link {
+  color: var(--db-billing-text);
+}
+
+.db-status-card__icon {
+  display: flex;
+  align-items: center;
+  color: var(--mc-text-link);
+}
+
+.db-status-card--billing .db-status-card__icon {
+  color: var(--db-billing-text);
+}
+
+/* ================ MAIN CONTENT CARD (Frame 52) ================
+   Figma: bg=#ffffff, r=12, pad=30, VERTICAL, gap=32 */
+.db-main-content {
+  background: var(--mc-bg-card);
+  border-radius: var(--mc-radius-card);
+  padding: 30px;
+}
+
+/* ================ TOOLBAR ================
+   Figma: Frame 427321932, 980×40, HORIZONTAL, gap=32 */
+.db-toolbar__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+/* Tabs: bg=#f3f3f3, r=12, height=40 */
+.db-tabs {
+  display: flex;
+  align-items: center;
+  background: var(--mc-bg-page);
+  border-radius: var(--mc-radius-card);
+  height: 40px;
+  flex-shrink: 0;
+}
+
+/* Each tab: Figma pad L=30 R=30, fontSize 13, fontWeight 700, NO icons
+   Active tab: rgba(138,138,138,0.3) — Figma fill opacity=0.3 color=#8a8a8a
+   Inactive tabs: visible=false → transparent */
+.db-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  border-radius: var(--mc-radius-card);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--mc-text-primary);
+  cursor: pointer;
+  padding: 0 30px;
+  height: 100%;
+  line-height: 20px;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.db-tab:hover {
+  background: rgba(138, 138, 138, 0.15);
+}
+
+/* Active tab: Figma fill opacity=0.3 color=#8a8a8a */
+.db-tab--active {
+  background: rgba(138, 138, 138, 0.3);
+}
+
+
+
+/* Search + Filter actions */
+.db-toolbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Search: 230×40, border 0.66px #8A8A8A, r=8 */
+.db-search-wrapper {
+  position: relative;
+  width: 230px;
+  height: 40px;
+}
+
+.db-search-input {
+  width: 100%;
+  height: 100%;
+  padding: 6px 12px 6px 32px;
+  border: 0.66px solid var(--mc-border);
+  border-radius: var(--mc-radius-input);
+  font-size: 13px;
+  box-sizing: border-box;
+  color: var(--mc-text-primary);
+  background: var(--mc-bg-input);
+  font-family: var(--mc-font-family);
+}
+
+.db-search-input::placeholder {
+  color: var(--mc-text-placeholder);
+}
+
+.db-search-input:focus {
+  border-color: var(--mc-text-link);
+  box-shadow: 0 0 0 1px var(--mc-text-link);
+  outline: none;
+}
+
+.db-search-icon {
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--mc-icon-muted);
+  pointer-events: none;
+  display: flex;
+}
+
+/* Filter button: 40×40, bg=#f3f3f3, r=8, icon only */
+.db-btn-filter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--mc-bg-page);
+  border: none;
+  border-radius: var(--mc-radius-input);
+  cursor: pointer;
+  padding: 10px;
+  color: var(--mc-icon-default);
+  flex-shrink: 0;
+}
+
+.db-btn-filter:hover {
+  background: #e8e8e8;
+}
+
+/* ================ FEED TABLE ================
+   Direct children of db-main-content (after toolbar).
+   Figma: Frame 427321944, VERTICAL, r=12, no gap, no pad.
+   Rows alternate: header=grey, row1=WHITE, row2=grey, row3=white... */
+.db-feed-table {
+  border-radius: var(--mc-radius-card);
+  overflow: hidden;
+}
+
+/* Table header: bg=#f3f3f3, r=12, pad T=20 B=20 L=100 R=20 */
+.db-table-header {
+  display: flex;
+  align-items: center;
+  background: var(--mc-bg-page);
+  border-radius: var(--mc-radius-card);
+  padding: 20px 20px 20px 100px;
+}
+
+.db-feed-col-header {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--mc-text-primary);
+  line-height: 20px;
+}
+
+/* Feed row: pad T=20 B=20 L=20, HORIZONTAL, gap=120 for chevron→content */
+.db-feed-row {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+/* WHITE rows (1st, 3rd, 5th...) — no border-radius */
+.db-feed-row--white {
+  background: var(--mc-bg-card);
+}
+
+/* GREY rows (2nd, 4th, 6th...) — with border-radius */
+.db-feed-row--grey {
+  background: var(--mc-bg-page);
+  border-radius: var(--mc-radius-card);
+}
+
+.db-feed-row:hover {
+  opacity: 0.9;
+}
+
+/* Chevron: 20px icon + right space to align with header paddingLeft=100 */
+.db-feed-col--chevron {
+  width: 20px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 40px;
+  color: var(--mc-icon-default);
+}
+
+/* Feed columns container — matches header columns */
+.db-feed-cols {
+  display: flex;
+  flex: 1;
+  align-items: center;
+}
+
+/* Feed name col: flex 1, HORIZONTAL, gap=12 */
+.db-feed-col--name {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Purple circle: 28×28, bg=#d187f3, r=100 */
+.db-feed-icon-circle {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: 100px;
+  background: var(--db-feed-icon-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.db-feed-icon-circle svg {
+  color: var(--db-feed-icon-fg);
+}
+
+.db-feed-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.db-feed-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--mc-text-primary);
+  line-height: 20px;
+}
+
+.db-feed-subtitle {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--mc-icon-muted);
+  line-height: 16px;
+}
+
+/* Other cols */
+.db-feed-col {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--mc-text-primary);
+  line-height: 16px;
+}
+
+/* Badge: bg=#cdfed4, color=#014b40, r=8, pad 2/8 */
+.db-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--db-badge-bg);
+  color: var(--db-badge-text);
+  border-radius: 8px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+/* 3-dot menu */
+.db-feed-col--menu {
+  flex: 0 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: var(--mc-icon-default);
+  cursor: pointer;
+}
+
+/* ================ EXPANDED SECTION ================
+   Figma: bg=#f3f3f3, r=12, pad=20, VERTICAL, gap=20
+   Top corners have NO radius — connects to the row above */
+.db-feed-expanded {
+  background: var(--mc-bg-page);
+  border-radius: 0 0 var(--mc-radius-card) var(--mc-radius-card);
+  padding: 20px;
+}
+
+/* When a row is expanded, its bottom corners become flat
+   to seamlessly connect to the expanded section below */
+.db-feed-row--expanded {
+  border-radius: var(--mc-radius-card) var(--mc-radius-card) 0 0 !important;
+}
+
+/* Expanded header row */
+.db-feed-expanded__header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* 3-column detail cards: HORIZONTAL, gap=12 */
+.db-detail-cols {
+  display: flex;
+  gap: 12px;
+  margin-left: 40px;
+}
+
+/* Each card: bg=#ffffff, r=12, pad=20 */
+.db-detail-card {
+  flex: 1;
+  background: var(--mc-bg-card);
+  border-radius: var(--mc-radius-card);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card header: gap=20 */
+.db-detail-card__header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.db-detail-card__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mc-text-primary);
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.db-detail-card__edit {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--mc-text-link);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.db-detail-card__edit:hover {
+  text-decoration: underline;
+}
+
+.db-detail-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+/* TextField: bg 5% black, r=8 */
+.db-textfield {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 8px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: var(--mc-radius-input);
+  min-height: 32px;
+  box-sizing: border-box;
+}
+
+.db-textfield__text {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--mc-text-placeholder);
+  line-height: 20px;
+}
+
+/* Filter row: "Published equa to Any" */
+.db-detail-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.db-detail-equa {
+  font-size: 14px;
+  color: var(--mc-text-primary);
+  line-height: 20px;
+}
+
+/* Matching column: big "10" number */
+.db-detail-big-number {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--mc-text-primary);
+  line-height: 40px;
+}
+
+.db-detail-sub-label {
+  font-size: 14px;
+  color: var(--mc-text-primary);
+  line-height: 24px;
+}
+
+/* Banner: bg=#eaf4ff, r=8, pad=8 */
+.db-banner {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  border-radius: var(--mc-radius-input);
+  background: #eaf4ff;
+  align-items: flex-start;
+  margin-top: 4px;
+}
+
+.db-banner__icon {
+  flex-shrink: 0;
+  color: var(--mc-text-link);
+  display: flex;
+}
+
+.db-banner__text {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--mc-text-primary);
+  line-height: 1.4;
+}
+
+.db-detail-filter-label {
+  font-size: 14px;
+  color: var(--mc-text-primary);
+  line-height: 20px;
+  margin-bottom: 8px;
+}
+
+/* ================ BILLING / Other Pages ================ */
+.db-plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  background: #f9fafb;
+  border-radius: var(--mc-radius-card);
+  padding: 16px;
+  margin-bottom: 24px;
+  border: 1px solid #f1f1f1;
+}
+
+.db-plan-limit-label {
+  font-size: 14px;
+  color: var(--mc-text-subdued);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.db-plan-limit-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mc-text-primary);
+}
+
+/* ================ RESPONSIVE ================ */
+@media (max-width: 768px) {
+  .db-status-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .db-toolbar__row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .db-tabs {
+    overflow-x: auto;
+  }
+
+  .db-search-wrapper {
+    width: 100%;
+  }
+
+  .db-detail-cols {
+    flex-direction: column;
+    margin-left: 0;
+  }
+
+  .db-table-header {
+    padding-left: 20px;
+  }
+}
+
+/* ===========================
+   Manage Account Screen Styles
+   =========================== */
+
+/* Card Section */
+.db-card-section {
+  background: var(--mc-bg-card);
+  border-radius: var(--mc-radius-card);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.db-card-section__title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--mc-text-primary);
+  margin-bottom: 16px;
+  line-height: 24px;
+}
+
+/* Form Fields */
+.db-field {
+  margin-bottom: 24px;
+}
+
+.db-field:last-child {
+  margin-bottom: 0;
+}
+
+.db-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--mc-text-primary);
+  margin-bottom: 8px;
+  line-height: 20px;
+}
+
+.db-helper {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--mc-text-subdued);
+  margin-top: 8px;
+  margin-bottom: 0;
+  line-height: 1.4;
+}
+
+/* Input Group */
+.db-input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.db-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--mc-border-light);
+  border-radius: var(--mc-radius-input);
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--mc-text-primary);
+  background: var(--mc-bg-input);
+  box-sizing: border-box;
+  height: 36px;
+}
+
+.db-input:focus {
+  border-color: var(--mc-text-link);
+  box-shadow: 0 0 0 1px var(--mc-text-link);
+  outline: none;
+}
+
+.db-input--has-suffix {
+  padding-right: 32px;
+}
+
+.db-input-group__suffix {
+  position: absolute;
+  right: 12px;
+  font-size: 14px;
+  color: var(--mc-text-subdued);
+  pointer-events: none;
+}
+
+/* Copy Button */
+.db-copy-btn {
+  position: absolute;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: var(--mc-icon-default);
+  border-radius: 4px;
+}
+
+.db-copy-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* Secondary Button (Outline) */
+.db-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  border: 1px solid var(--mc-border-light);
+  border-radius: 8px;
+  /* Standard radius */
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--mc-text-primary);
+  cursor: pointer;
+  height: 32px;
+  box-sizing: border-box;
+}
+
+.db-btn-secondary:hover {
+  background: #f9fafb;
+  border-color: #d1d1d1;
+}
+
+/* Switch Component */
+.db-switch-item {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.db-switch {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.db-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.db-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 20px;
+}
+
+.db-slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked+.db-slider {
+  background-color: var(--mc-btn-dark);
+}
+
+input:checked+.db-slider:before {
+  transform: translateX(16px);
+}
+
+.db-switch-label {
+  margin-left: 12px;
+}
+
+/* Warning Banner */
+.db-banner--warning {
+  background-color: #fff8e6;
+  /* Light orange */
+  border-radius: var(--mc-radius-input);
+  padding: 12px 16px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  align-items: flex-start;
+}
+
+.db-banner--warning .db-banner__icon {
+  color: #b98900;
+  /* Darker orange/brown for icon */
+  margin-top: 2px;
+}
+
+.db-banner--content {
+  flex: 1;
+}
+
+.db-banner--title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4a4a4a;
+  line-height: 20px;
+}
+
+/* Checkbox Component */
+.db-checkbox {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.db-checkbox input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.db-checkbox-box {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--mc-border);
+  border-radius: 4px;
+  /* Standard rounded checkbox */
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.db-checkbox input:checked+.db-checkbox-box {
+  background: var(--mc-text-primary);
+  border-color: var(--mc-text-primary);
+}
+
+.db-checkbox-icon {
+  width: 14px;
+  height: 14px;
+  color: white;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.2s;
+}
+
+.db-checkbox input:checked+.db-checkbox-box .db-checkbox-icon {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.db-checkbox:hover .db-checkbox-box {
+  border-color: var(--mc-text-primary);
+}
+
+/* Billing Page Styles */
+.db-gray-box {
+  background: #f3f3f3;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.db-info-row {
+  display: flex;
+  gap: 80px;
+  padding: 0 20px;
+}
+
+.db-info-label {
+  width: 90px;
+  flex-shrink: 0;
+  font-size: 14px;
+  color: var(--mc-text-primary);
+  line-height: 20px;
+}
+
+.db-limit-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.db-limit-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 214px;
+}
+
+.db-limit-main {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--mc-text-primary);
+  line-height: 20px;
+}
+
+.db-limit-sub {
+  font-size: 12px;
+  color: #b5b5b5;
+  /* Specific subdued color from design */
+  line-height: 16px;
+}
+
+.db-included-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.db-included-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  /* Default to center for single lines/pills */
+}
+
+.db-included-item--align-start {
+  align-items: flex-start;
+}
+
+/* Layered Icons */
+.db-icon-layered {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.db-icon-layer {
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.db-icon-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.db-check-text {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--mc-text-primary);
+}
+
+.db-check-text--bold {
+  font-weight: 700;
+}
+
+.db-feature-pill {
+  background: #f3f3f3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px 0 0;
+  /* No vertical padding, right padding for capsule look */
+  border-radius: 50px;
+  /* Capsule shape */
+  height: 28px;
+}
